@@ -16,6 +16,7 @@ Interviews and quotes
 * **PLANADVISER**, May 2023. [“Giving Older Workers the Choice to Work or Retire with Dignity”](https://www.planadviser.com/giving-older-workers-choice-work-retire-dignity/){:target="_blank"}
 * **PLANSPONSOR**, December 2022. [“Middle Income Retirees at Risk of Slipping into Poverty”](https://www.plansponsor.com/middle-income-retirees-risk-slipping-poverty/){:target="_blank"}
 * **The Washington Post**, February 2022. [“Millions of baby boomers have left the workplace since 2020. Are they coming back?”](https://www.washingtonpost.com/business/2022/02/25/great-resignation-older-workers/){:target="_blank"}
+* **The Wall Street Journal**, October 2021. [“Covid-19 Pushed Many Americans to Retire. The Economy Needs Them Back.”](https://www.wsj.com/economy/jobs/covid-19-pushed-many-americans-to-retire-the-economy-needs-them-back-11635691340){:target="_blank"}
 * **AARP**, March 2021. [“In One Year, Pandemic Forced Millions of Workers to Retire Early”](https://www.aarp.org/work/careers/pandemic-workers-early-retirement/){:target="_blank"}
 * **City Limits**, December 2020. [“Pandemic May Spur Retirements Among Not-So-Old New Yorkers”](https://citylimits.org/2020/12/08/pandemic-may-spur-retirements-among-not-so-old-new-yorkers/){:target="_blank"}
 * **AARP**, November 2020. [“Jobless Rate for Older Workers Dips in October”](https://www.aarp.org/work/careers/october-2020-jobless-rate/){:target="_blank"}
