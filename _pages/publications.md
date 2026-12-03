@@ -11,6 +11,8 @@ Books
 **The Cambridge History of Inequality**<br>
 Teresa Ghilarducci and Siavash Radpour (eds.). Cambridge University Press, in preparation.
 
+An edited volume that brings together scholars from across the social sciences to trace how economic inequality has developed over time, and how institutions such as labor markets, social insurance and retirement systems have shaped who gets what.
+
 Journal Articles
 ===
 
