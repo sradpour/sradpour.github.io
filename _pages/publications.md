@@ -5,6 +5,14 @@ permalink: /publications/
 author_profile: true
 ---
 
+Books
+===
+
+**The Cambridge History of Inequality**<br>
+Teresa Ghilarducci and Siavash Radpour (eds.). Cambridge University Press, in preparation.
+
+An edited volume that brings together scholars from across the social sciences to trace how economic inequality has developed over time and the forces that have shaped it.
+
 Journal Articles
 ===
 

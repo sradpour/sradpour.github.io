@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Siavash Radpour"
 title_separator          : "-"
 name                     : &name "Siavash Radpour"
-description              : &description "personal description"
+description              : &description "Siavash Radpour, Assistant Professor of Economics at Stockton University. Research on the political economy of aging, retirement security, and inequality."
 url                      : https://sradpour.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sradpour/sradpour.github.io"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -83,7 +83,7 @@ author:
   name             : "Siavash Radpour"
   avatar           : "sia.jpg"
   bio              : "Assistant Professor of Economics"
-  location         : "Galloway, DC"
+  location         : "Galloway, NJ"
   employer         : "Stockton University"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=O7vq1X4AAAAJ"
@@ -123,6 +123,8 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator
+  - temp
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
