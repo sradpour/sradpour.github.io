@@ -7,7 +7,7 @@ author_profile: true
 
 <p class="r-intro">News coverage, interviews, talks and public events on older workers, retirement security and inequality.</p>
 
-<div class="featured-in"><span class="label">Featured in</span><span class="outlets">{% for o in site.data.media.featured_in %}{{ o }}{% unless forloop.last %}<span class="sep">|</span>{% endunless %}{% endfor %}</span></div>
+<div class="featured-in"><span class="label">Featured in</span><span class="outlets">{% for o in site.data.media.featured_in %}<span class="outlet">{{ o }}</span>{% unless forloop.last %}<span class="sep">|</span>{% endunless %}{% endfor %}</span></div>
 
 {% for section in site.data.media.sections %}
 <h2>{{ section.heading }}</h2>
