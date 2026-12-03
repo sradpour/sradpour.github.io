@@ -195,6 +195,8 @@ a:hover, a:focus { color: $r-accent-d; text-decoration: underline; text-underlin
   max-width: 46em;
 }
 .featured-in span.label {
+  display: block;
+  margin-bottom: 0.3em;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   font-size: 0.72rem;
