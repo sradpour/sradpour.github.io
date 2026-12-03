@@ -11,6 +11,9 @@ main:
     
   - title: "CV"
     url: /cv/
+
+  - title: "Econ Games"
+    url: /games/
     
 #   - title: "Portfolio"
 #    url: /portfolio/
