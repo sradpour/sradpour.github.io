@@ -5,22 +5,21 @@ permalink: /publications/
 author_profile: true
 ---
 
+{% include base_path %}
+
+<p class="r-intro">Research on retirement security, older workers, caregiving and inequality. A full list is also on <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
 Books
 ===
 
-**The Cambridge History of Inequality**<br>
-Teresa Ghilarducci and Siavash Radpour (eds.). Cambridge University Press, in preparation.
-
-An edited volume that brings together scholars from across the social sciences to trace how economic inequality has developed over time and the forces that have shaped it.
+<div class="book-card">
+  <p class="book-card__title">The Cambridge History of Inequality</p>
+  <p class="book-card__meta">Teresa Ghilarducci and <strong>Siavash Radpour</strong> (eds.) · Cambridge University Press · in preparation</p>
+  <p class="book-card__desc">An edited volume that brings together scholars from across the social sciences to trace how economic inequality has developed over time and the forces that have shaped it.</p>
+</div>
 
 Journal Articles
 ===
-
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
 
 {% for post in site.publications reversed %}
   {% include archive-single.html %}
@@ -35,6 +34,7 @@ Working Papers
 
 Policy Notes and Reports
 ===
+
 {% for post in site.policyNotes reversed %}
   {% include archive-single.html %}
 {% endfor %}

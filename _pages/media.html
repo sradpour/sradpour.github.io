@@ -1,0 +1,23 @@
+---
+layout: archive
+title: "Media & Talks"
+permalink: /media/
+author_profile: true
+---
+
+<p class="r-intro">News coverage, interviews, talks and public events on older workers, retirement security and inequality.</p>
+
+<div class="featured-in"><span class="label">Featured in</span><span class="outlets">{% for o in site.data.media.featured_in %}{{ o }}{% unless forloop.last %}<span class="sep">|</span>{% endunless %}{% endfor %}</span></div>
+
+{% for section in site.data.media.sections %}
+<h2>{{ section.heading }}</h2>
+{% for it in section.items %}
+<div class="mentry">
+  <div class="mentry__date">{{ it.date }}</div>
+  <div>
+    <p class="mentry__title"><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a></p>
+    <p class="mentry__meta"><span class="mentry__outlet">{{ it.outlet }}</span>{% if it.note %} · {{ it.note }}{% endif %}{% if it.extra_url %}<span class="mentry__extra"><a href="{{ it.extra_url }}" target="_blank" rel="noopener">{{ it.extra_label }}</a></span>{% endif %}</p>
+  </div>
+</div>
+{% endfor %}
+{% endfor %}

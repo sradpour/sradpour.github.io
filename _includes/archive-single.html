@@ -12,6 +12,20 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% if post.collection == 'publications' or post.collection == 'workingPapers' or post.collection == 'policyNotes' %}
+{% assign c = post.citation | replace: '&quot;', '"' | replace: '&amp;apos;', "'" | strip %}
+{% assign parts = c | split: '"' %}
+{% assign authors = parts[0] | replace: '  ', ' ' | strip %}
+{% assign alen = authors | size | minus: 1 %}
+{% assign lastc = authors | slice: alen %}
+{% if lastc == ',' %}{% assign authors = authors | slice: 0, alen %}{% endif %}
+{% assign authors = authors | replace: 'Siavash Radpour', '<strong>Siavash Radpour</strong>' | replace: 'S Radpour', '<strong>S Radpour</strong>' %}
+{% assign plink = post.link | default: post.paperurl %}
+<article class="pub" itemscope itemtype="http://schema.org/CreativeWork">
+  <h3 class="pub__title" itemprop="headline">{% if plink %}<a href="{{ plink }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
+  <p class="pub__meta">{% if parts.size >= 3 %}{{ authors }}. <span class="pub__venue">{{ post.venue }}</span>, {{ post.date | date: "%Y" }}.{% else %}{{ post.citation }}{% endif %}<span class="pub__links">{% if plink %}<a href="{{ plink }}" target="_blank" rel="noopener">Read</a>{% else %}<a href="https://scholar.google.com/scholar?q={{ post.title | cgi_escape }}" target="_blank" rel="noopener">Scholar</a>{% endif %}</span></p>
+</article>
+{% else %}
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
@@ -101,3 +115,4 @@
     
   </article>
 </div>
+{% endif %}

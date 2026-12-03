@@ -1,0 +1,263 @@
+/* ==========================================================================
+   Refined site styling (loaded last, overrides the AcademicPages defaults)
+   ========================================================================== */
+
+$r-serif   : "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+$r-sans    : "Inter", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$r-ink     : #1f2328;   // main text
+$r-muted   : #5f6b76;   // secondary text
+$r-faint   : #8a949d;   // dates, labels
+$r-rule    : #e6e9ec;   // hairlines
+$r-accent  : #1f4e79;   // deep blue
+$r-accent-d: #163a5b;
+$r-tint    : #f3f6f9;
+
+html { font-size: 16px; }
+@media (min-width: 64em) { html { font-size: 17px; } }
+
+body {
+  font-family: $r-sans;
+  color: $r-ink;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $r-serif;
+  color: $r-ink;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+/* Links: accent colour, underline only on hover */
+a, a:visited { color: $r-accent; text-decoration: none; }
+a:hover, a:focus { color: $r-accent-d; text-decoration: underline; text-underline-offset: 0.18em; }
+
+.page__content a, .archive a { text-decoration: none; }
+.page__content a:hover, .archive a:hover { text-decoration: underline; }
+
+/* --------------------------------------------------------------------------
+   Masthead
+   -------------------------------------------------------------------------- */
+.masthead {
+  border-bottom: 1px solid $r-rule;
+  background: #fff;
+}
+.masthead__inner-wrap { padding: 0.9em 1em; }
+.masthead__menu-item a,
+.masthead__menu-item a:visited {
+  color: $r-muted;
+  font-family: $r-sans;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.masthead__menu-item a:hover { color: $r-accent; text-decoration: none; }
+.masthead__menu-item--lg a,
+.masthead__menu-item--lg a:visited {
+  font-family: $r-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: $r-ink;
+  letter-spacing: 0;
+}
+.greedy-nav .visible-links a:before { background: $r-accent; height: 2px; }
+.greedy-nav button { background-color: $r-ink; }
+
+/* --------------------------------------------------------------------------
+   Sidebar / author profile
+   -------------------------------------------------------------------------- */
+.author__avatar img {
+  border: none;
+  padding: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.author__name {
+  font-family: $r-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: $r-ink;
+  margin-top: 0.6em;
+}
+.author__bio { color: $r-muted; font-size: 0.82rem; }
+.author__urls { font-size: 0.82rem; }
+.author__urls li { color: $r-muted; margin-bottom: 0.35em; }
+.author__urls a, .author__urls a:visited { color: $r-muted; }
+.author__urls a:hover { color: $r-accent; text-decoration: none; }
+.author__urls .fa, .author__urls .fas, .author__urls .fab, .author__urls .ai { color: $r-faint; }
+
+/* --------------------------------------------------------------------------
+   Page titles and section headings
+   -------------------------------------------------------------------------- */
+.page__title {
+  font-family: $r-serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-top: 0.2em;
+  margin-bottom: 0.6em;
+}
+
+/* Section headings inside list pages (Publications, Media & Talks) */
+.archive > h1:not(.page__title),
+.archive > h2,
+.page__content > h2 {
+  font-family: $r-sans;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: $r-faint;
+  border-top: 1px solid $r-rule;
+  padding-top: 1.6em;
+  margin-top: 2.4em;
+  margin-bottom: 1.1em;
+}
+
+.page__content p,
+.archive p { line-height: 1.7; }
+
+.page__content { font-size: 1rem; }
+
+.r-intro {
+  color: $r-muted;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  max-width: 42em;
+}
+
+/* --------------------------------------------------------------------------
+   Publication entries
+   -------------------------------------------------------------------------- */
+.pub {
+  margin: 0 0 1.35em;
+  max-width: 46em;
+}
+.pub__title {
+  font-family: $r-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 0.2em;
+  color: $r-ink;
+}
+.pub__title a, .pub__title a:visited { color: $r-ink; }
+.pub__title a:hover { color: $r-accent; }
+.pub__meta {
+  font-size: 0.88rem;
+  color: $r-muted;
+  line-height: 1.55;
+  margin: 0;
+}
+.pub__meta strong { color: $r-ink; font-weight: 600; }
+.pub__venue { font-style: italic; }
+.pub__links { margin-left: 0.4em; white-space: nowrap; }
+.pub__links a {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid $r-rule;
+  border-radius: 3px;
+  padding: 0.1em 0.45em;
+  margin-left: 0.25em;
+  color: $r-accent;
+}
+.pub__links a:hover { background: $r-tint; text-decoration: none; }
+
+/* Book card */
+.book-card {
+  background: $r-tint;
+  border-left: 3px solid $r-accent;
+  border-radius: 2px;
+  padding: 1.1em 1.3em;
+  margin: 0 0 1em;
+  max-width: 46em;
+}
+.book-card__title {
+  font-family: $r-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.15em;
+}
+.book-card__meta { font-size: 0.9rem; color: $r-muted; margin: 0 0 0.6em; }
+.book-card__desc { font-size: 0.95rem; margin: 0; line-height: 1.6; }
+
+/* --------------------------------------------------------------------------
+   Media & Talks entries
+   -------------------------------------------------------------------------- */
+.featured-in {
+  font-size: 0.86rem;
+  color: $r-faint;
+  border-top: 1px solid $r-rule;
+  border-bottom: 1px solid $r-rule;
+  padding: 0.85em 0;
+  margin: 1.2em 0 0.4em;
+  max-width: 46em;
+}
+.featured-in span.label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-right: 0.8em;
+}
+.featured-in .outlets {
+  font-family: $r-serif;
+  font-size: 1rem;
+  color: $r-ink;
+}
+.featured-in .sep { color: $r-rule; margin: 0 0.45em; }
+
+.mentry {
+  display: grid;
+  grid-template-columns: 6.2em 1fr;
+  column-gap: 1.2em;
+  margin: 0 0 1.15em;
+  max-width: 46em;
+}
+.mentry__date {
+  font-size: 0.78rem;
+  color: $r-faint;
+  padding-top: 0.25em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.mentry__title {
+  font-family: $r-serif;
+  font-size: 1.04rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+.mentry__title a, .mentry__title a:visited { color: $r-ink; }
+.mentry__title a:hover { color: $r-accent; }
+.mentry__meta {
+  font-size: 0.86rem;
+  color: $r-muted;
+  margin: 0.15em 0 0;
+  line-height: 1.5;
+}
+.mentry__outlet { font-weight: 600; color: $r-ink; }
+.mentry__extra a {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-left: 0.5em;
+}
+@media (max-width: 37.5em) {
+  .mentry { grid-template-columns: 1fr; }
+  .mentry__date { padding-top: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.page__footer {
+  background: #fafbfc;
+  border-top: 1px solid $r-rule;
+  color: $r-faint;
+}
+.page__footer a, .page__footer a:visited { color: $r-muted; }
+.page__footer-copyright { font-size: 0.75rem; }
