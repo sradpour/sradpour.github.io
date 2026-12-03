@@ -5,6 +5,12 @@ permalink: /publications/
 author_profile: true
 ---
 
+Books
+===
+
+**The Cambridge History of Inequality**<br>
+Teresa Ghilarducci and Siavash Radpour (eds.). Cambridge University Press, in preparation.
+
 Journal Articles
 ===
 
